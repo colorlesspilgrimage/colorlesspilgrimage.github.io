@@ -198,7 +198,7 @@ a { color: inherit; }
   .contact { padding: 96px 0; }
   .btn { padding: 13px 18px; }
   .line-map { margin: 0 -8px; width: calc(100% + 16px); max-width: none; }
-  .line-map .name { font-size: 29px; letter-spacing: -0.03em; }
+  .line-map .name { font-size: 26px; letter-spacing: -0.03em; }
   .line-map .sub { display: none; }
 }
 
