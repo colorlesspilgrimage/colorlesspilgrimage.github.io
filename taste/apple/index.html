@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste · apple.com</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap">
+<style>
+  :root { --canvas: #e9e9ec; --canvas-ink: #6e6e73; }
+  :root {
+    --taste-ground: #ffffff;
+    --taste-ground-alt: #f5f5f7;
+    --taste-ground-dark: #000000;
+    --taste-ink: #1d1d1f;
+    --taste-ink-soft: #6e6e73;
+    --taste-ink-dark: #f5f5f7;
+    --taste-line: #d2d2d7;
+    --taste-accent: #0071e3;
+    --taste-accent-hover: #0077ed;
+    --taste-link: #0066cc;
+    --taste-link-dark: #2997ff;
+    --taste-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --taste-radius-pill: 980px;
+    --taste-radius-tile: 18px;
+    --taste-ease: cubic-bezier(.4, 0, .6, 1);
+  }
+</style>
+<script src="canvas.js"></script>
+</head>
+<body>
+<!--
+TASTE · apple.com
+Source:   https://www.apple.com · 2026-12-12. The host was blocked from this session's network, so nothing was
+          measured live: values are ≈, from Apple's published CSS conventions as known, not from a capture.
+Feels:    hushed, confident, product-first; huge centred type, one blue, white and near-black tiles
+Rules:    - Ink #1d1d1f / #6e6e73 on #fff and #f5f5f7; dark tiles #000 with #f5f5f7 ink; never pure black text
+          - Headline 600 at 56/60, tracking -0.005em; tagline 400 28/32 +0.007em; body 17/25 400, -0.022em
+          - One accent #0071e3, only for pill buttons and links (#2997ff on dark); no other colour in the chrome
+          - Tiles stack full-width, text centred in the top ≈ 25%, the picture fills the rest; 12px gutters
+          - Pill buttons radius 980px, 11px 21px padding, 17px; hover colour only, 0.15s ease
+Swaps:    SF Pro Display / Text → Inter (SF Pro is licensed for Apple platforms only); opsz axis stands in for Display/Text
+Avoid:    gradients behind type, drop shadows on chrome, more than one accent, left-aligned hero copy, weights above 600
+-->
+
+<template id="palette" data-name="Palette · white, mist, near-black and one blue" data-w="640">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font: 13px/18px var(--taste-sans); }
+    .wrap { padding: 28px; }
+    .strip { display: flex; height: 120px; border-radius: 12px; overflow: hidden; outline: 1px solid var(--taste-line); }
+    .keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 20px; }
+    .keys i { display: block; width: 14px; height: 14px; border-radius: 4px; margin-bottom: 8px; outline: 1px solid var(--taste-line); }
+    .role { color: var(--taste-ink-soft); }
+  </style>
+  <div class="wrap">
+    <div class="strip">
+      <div style="flex:38;background:#fff"></div><div style="flex:24;background:#f5f5f7"></div><div style="flex:20;background:#000"></div><div style="flex:9;background:#1d1d1f"></div><div style="flex:5;background:#6e6e73"></div><div style="flex:2;background:#0071e3"></div><div style="flex:2;background:#2997ff"></div>
+    </div>
+    <div class="keys">
+      <div><i style="background:#fff"></i>#ffffff<div class="role">ground · light tiles</div></div>
+      <div><i style="background:#f5f5f7"></i>#f5f5f7<div class="role">ground · alt tiles, ink on dark</div></div>
+      <div><i style="background:#000"></i>#000000<div class="role">ground · dark tiles</div></div>
+      <div><i style="background:#1d1d1f"></i>#1d1d1f<div class="role">ink · headlines, body</div></div>
+      <div><i style="background:#6e6e73"></i>#6e6e73<div class="role">ink · secondary, footer</div></div>
+      <div><i style="background:#d2d2d7"></i>#d2d2d7<div class="role">line · hairlines</div></div>
+      <div><i style="background:#0071e3"></i>#0071e3<div class="role">accent · pill buttons</div></div>
+      <div><i style="background:#2997ff"></i>#2997ff<div class="role">accent · links on dark</div></div>
+    </div>
+  </div>
+</template>
+
+<template id="fonts" data-name="Fonts · one neo-grotesque, three weights" data-w="560">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); }
+    .card { padding: 28px; display: grid; grid-template-columns: auto 1fr; gap: 6px 28px; align-items: end; }
+    .aa { font-size: 120px; line-height: .8; letter-spacing: -0.03em; font-weight: 600; }
+    .set { font-size: 15px; line-height: 22px; color: var(--taste-ink-soft); word-break: break-all; }
+    .weights { grid-column: 1 / -1; margin-top: 22px; border-top: 1px solid var(--taste-line); }
+    .weights div { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--taste-line); font-size: 22px; letter-spacing: -0.01em; }
+    .weights span { font-size: 12px; font-weight: 400; color: var(--taste-ink-soft); letter-spacing: 0; }
+    .name { grid-column: 1 / -1; margin-top: 14px; font-size: 13px; color: var(--taste-ink-soft); }
+  </style>
+  <div class="card">
+    <div class="aa">Aa</div>
+    <div class="set">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</div>
+    <div class="weights">
+      <div style="font-weight:600">Quietly brilliant <span>600 · headlines, eyebrows</span></div>
+      <div style="font-weight:500">Quietly brilliant <span>500 · nav wordmark, tile labels</span></div>
+      <div style="font-weight:400">Quietly brilliant <span>400 · taglines, body, buttons</span></div>
+    </div>
+    <div class="name">SF Pro Display / Text → Inter (open licence), optical sizes on</div>
+  </div>
+</template>
+
+<template id="type-scale" data-name="Type scale · hero to footnote" data-w="720">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); }
+    .row { display: grid; grid-template-columns: 1fr 210px; align-items: baseline; gap: 24px; padding: 14px 28px; border-top: 1px solid var(--taste-line); }
+    .row:first-child { border-top: 0; padding-top: 28px; }
+    .row:last-child { padding-bottom: 28px; }
+    .label { font-size: 12px; line-height: 16px; color: var(--taste-ink-soft); font-variant-numeric: tabular-nums; }
+  </style>
+  <div class="row"><span style="font: 600 56px/60px var(--taste-sans); letter-spacing: -0.005em">Hello, evening.</span><span class="label">headline · 600 · 56/60 · −0.005em</span></div>
+  <div class="row"><span style="font: 600 40px/44px var(--taste-sans); letter-spacing: 0">Lighter. Faster.</span><span class="label">tile headline · 600 · 40/44 · 0</span></div>
+  <div class="row"><span style="font: 400 28px/32px var(--taste-sans); letter-spacing: .007em">Built for the way you work.</span><span class="label">tagline · 400 · 28/32 · +0.007em</span></div>
+  <div class="row"><span style="font: 400 21px/28px var(--taste-sans); letter-spacing: .011em">Every detail, considered twice.</span><span class="label">intro · 400 · 21/28 · +0.011em</span></div>
+  <div class="row"><span style="font: 400 17px/25px var(--taste-sans); letter-spacing: -0.022em">A small change that saves an hour every day.</span><span class="label">body · 400 · 17/25 · −0.022em</span></div>
+  <div class="row"><span style="font: 400 12px/16px var(--taste-sans); letter-spacing: -0.01em; color: var(--taste-ink-soft)">Available in two finishes. Terms apply.</span><span class="label">nav / footnote · 400 · 12/16 · −0.01em</span></div>
+</template>
+
+<template id="signature" data-name="Signature · the object centred under its headline" data-w="960">
+  <style>
+    :host { display: block; background: var(--taste-ground-alt); color: var(--taste-ink); font-family: var(--taste-sans); text-align: center; overflow: hidden; }
+    h2 { margin: 0; padding-top: 52px; font: 600 56px/60px var(--taste-sans); letter-spacing: -0.005em; }
+    p { margin: 6px 0 0; font: 400 28px/32px var(--taste-sans); letter-spacing: .007em; }
+    .ctas { display: flex; gap: 14px; justify-content: center; margin-top: 20px; }
+    .btn { font: 400 17px/1 var(--taste-sans); letter-spacing: -0.022em; border-radius: 980px; padding: 11px 21px; text-decoration: none; transition: background-color .15s var(--taste-ease), color .15s var(--taste-ease); }
+    .fill { background: var(--taste-accent); color: #fff; } .fill:hover { background: var(--taste-accent-hover); }
+    .ghost { color: var(--taste-accent); box-shadow: inset 0 0 0 1px var(--taste-accent); } .ghost:hover { background: var(--taste-accent); color: #fff; }
+    .btn:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 3px; }
+    svg { display: block; margin: 36px auto 0; width: 620px; height: auto; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+  <h2>Lumen Pro</h2>
+  <p>A lamp that knows the hour.</p>
+  <div class="ctas"><a class="btn fill" href="#">Learn more</a><a class="btn ghost" href="#">Buy</a></div>
+  <svg viewBox="0 0 620 300" role="img" aria-label="A brushed aluminium desk lamp with a glass diffuser, lit from above">
+    <defs>
+      <linearGradient id="al" x1="0" x2="1"><stop offset="0" stop-color="#b9bcc2"/><stop offset=".35" stop-color="#eef0f3"/><stop offset=".55" stop-color="#d4d7dc"/><stop offset="1" stop-color="#8e9198"/></linearGradient>
+      <radialGradient id="glow" cx=".5" cy=".2" r=".7"><stop offset="0" stop-color="#fffbe9"/><stop offset=".5" stop-color="#ffefc4" stop-opacity=".55"/><stop offset="1" stop-color="#f5f5f7" stop-opacity="0"/></radialGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#e6e8ec" stop-opacity=".7"/></linearGradient>
+    </defs>
+    <ellipse cx="310" cy="250" rx="300" ry="90" fill="url(#glow)"/>
+    <ellipse cx="310" cy="288" rx="150" ry="10" fill="#000" opacity=".12"/>
+    <rect x="200" y="268" width="220" height="18" rx="9" fill="url(#al)"/>
+    <rect x="304" y="96" width="12" height="176" rx="6" fill="url(#al)"/>
+    <path d="M190 104 Q310 40 430 104 L420 118 Q310 66 200 118 Z" fill="url(#al)"/>
+    <path d="M200 118 Q310 66 420 118 Q310 132 200 118 Z" fill="url(#glass)"/>
+    <path d="M232 98 Q300 64 360 76" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+  </svg>
+</template>
+
+<template id="buttons" data-name="Button · pill and text link, every state" data-w="600">
+  <style>
+    :host { display: block; background: var(--taste-ground); font-family: var(--taste-sans); }
+    .grid { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 16px 18px; padding: 28px; align-items: center; }
+    .label { font-size: 12px; color: var(--taste-ink-soft); }
+    .btn { font: 400 17px/1 var(--taste-sans); letter-spacing: -0.022em; border: 0; border-radius: var(--taste-radius-pill); padding: 11px 21px; cursor: pointer; transition: background-color .15s var(--taste-ease), color .15s var(--taste-ease); }
+    .fill { color: #fff; background: var(--taste-accent); } .fill:hover, .fill.is-hover { background: var(--taste-accent-hover); }
+    .fill:active, .fill.is-press { background: #006edb; }
+    .ghost { color: var(--taste-accent); background: transparent; box-shadow: inset 0 0 0 1px var(--taste-accent); }
+    .ghost:hover, .ghost.is-hover, .ghost:active, .ghost.is-press { background: var(--taste-accent); color: #fff; }
+    .btn:focus-visible, .btn.is-focus { outline: 2px solid var(--taste-accent); outline-offset: 3px; }
+    a.link { font: 400 17px/1 var(--taste-sans); letter-spacing: -0.022em; color: var(--taste-link); text-decoration: none; }
+    a.link:hover, a.link.is-hover { text-decoration: underline; }
+    a.link:focus-visible, a.link.is-focus { outline: 2px solid var(--taste-accent); outline-offset: 3px; border-radius: 2px; }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+  </style>
+  <div class="grid">
+    <span class="label">rest</span><span class="label">hover</span><span class="label">press</span><span class="label">focus</span>
+    <button class="btn fill" type="button">Learn more</button><button class="btn fill is-hover" type="button">Learn more</button><button class="btn fill is-press" type="button">Learn more</button><button class="btn fill is-focus" type="button">Learn more</button>
+    <button class="btn ghost" type="button">Buy</button><button class="btn ghost is-hover" type="button">Buy</button><button class="btn ghost is-press" type="button">Buy</button><button class="btn ghost is-focus" type="button">Buy</button>
+    <a class="link" href="#">Watch the film ›</a><a class="link is-hover" href="#">Watch the film ›</a><a class="link" href="#">Watch the film ›</a><a class="link is-focus" href="#">Watch the film ›</a>
+  </div>
+</template>
+
+<template id="tile-pair" data-name="Tile · two-up, light and dark" data-w="720">
+  <style>
+    :host { display: block; background: var(--taste-ground); font-family: var(--taste-sans); padding: 12px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .tile { height: 300px; text-align: center; padding-top: 40px; overflow: hidden; position: relative; }
+    .light { background: var(--taste-ground-alt); color: var(--taste-ink); }
+    .dark { background: var(--taste-ground-dark); color: var(--taste-ink-dark); }
+    h3 { margin: 0; font: 600 32px/36px var(--taste-sans); }
+    p { margin: 4px 0 0; font: 400 17px/25px var(--taste-sans); letter-spacing: -0.022em; }
+    .links { margin-top: 12px; display: flex; gap: 22px; justify-content: center; font-size: 15px; }
+    .links a { color: var(--taste-link); text-decoration: none; } .dark .links a { color: var(--taste-link-dark); }
+    .links a:hover { text-decoration: underline; } .links a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+    .disc { position: absolute; left: 50%; bottom: -70px; width: 200px; height: 200px; margin-left: -100px; border-radius: 50%; }
+    .light .disc { background: radial-gradient(circle at 40% 30%, #fff 0, #e3e5ea 35%, #b8bcc4 75%, #9aa0a8 100%); box-shadow: inset 0 -12px 30px rgba(0,0,0,.12); }
+    .dark .disc { background: radial-gradient(circle at 40% 30%, #5a5d66 0, #2a2c31 45%, #111214 100%); box-shadow: 0 0 80px rgba(41,151,255,.25), inset 0 0 0 2px rgba(255,255,255,.06); }
+  </style>
+  <div class="grid">
+    <div class="tile light"><h3>Pebble</h3><p>Small enough to forget.</p><div class="links"><a href="#">Learn more ›</a><a href="#">Buy ›</a></div><div class="disc" role="img" aria-label="A matte silver pebble-shaped speaker"></div></div>
+    <div class="tile dark"><h3>Pebble Night</h3><p>Same pebble. New hours.</p><div class="links"><a href="#">Learn more ›</a><a href="#">Buy ›</a></div><div class="disc" role="img" aria-label="A graphite pebble-shaped speaker with a faint blue glow"></div></div>
+  </div>
+</template>
+
+<template id="nav" data-name="Nav · translucent bar, 44 tall" data-w="720" data-h="140">
+  <style>
+    :host { display: block; height: 100%; font-family: var(--taste-sans); background: linear-gradient(180deg, #2a2b30, #0b0b0d); position: relative; }
+    nav { position: absolute; inset: 0 0 auto 0; height: 44px; display: flex; align-items: center; justify-content: center; gap: 32px;
+          background: rgba(22,22,23,.8); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+    a { font: 400 12px/1 var(--taste-sans); letter-spacing: -0.01em; color: rgba(255,255,255,.8); text-decoration: none; transition: color .32s var(--taste-ease); }
+    a:hover { color: #fff; } a:focus-visible { outline: 2px solid var(--taste-link-dark); outline-offset: 4px; border-radius: 2px; }
+    .mark { width: 14px; height: 14px; border-radius: 50%; border: 2px solid rgba(255,255,255,.85); }
+    p { position: absolute; top: 70px; width: 100%; text-align: center; margin: 0; color: #f5f5f7; font: 600 24px/28px var(--taste-sans); }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+  <nav><span class="mark" aria-hidden="true"></span><a href="#">Store</a><a href="#">Lamps</a><a href="#">Speakers</a><a href="#">Desks</a><a href="#">Support</a></nav>
+  <p>Content scrolls under the glass.</p>
+</template>
+
+<template id="motion" data-name="Motion · headline settles in" data-w="480" data-h="240">
+  <style>
+    :host { display: block; position: relative; height: 100%; background: var(--taste-ground); font-family: var(--taste-sans); text-align: center; color: var(--taste-ink); }
+    .stage { padding-top: 64px; }
+    h4 { margin: 0; font: 600 40px/44px var(--taste-sans); opacity: 0; transform: translateY(30px); transition: opacity 1s var(--taste-ease), transform 1s var(--taste-ease); }
+    p { margin: 6px 0 0; font: 400 21px/28px var(--taste-sans); color: var(--taste-ink-soft); opacity: 0; transform: translateY(30px); transition: opacity 1s var(--taste-ease) .15s, transform 1s var(--taste-ease) .15s; }
+    .on h4, .on p { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { h4, p { transition: none; opacity: 1; transform: none; } }
+    .pause { position: absolute; right: 12px; bottom: 12px; font: 12px var(--taste-sans); background: none; border: 0; color: var(--taste-ink-soft); cursor: pointer; }
+    .pause:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 2px; border-radius: 2px; }
+  </style>
+  <div class="stage"><h4>Right on time.</h4><p>It rises as you arrive.</p></div>
+  <button class="pause" type="button">Pause</button>
+</template>
+<script>
+  taste.setup('motion', (root) => {
+    const stage = root.querySelector('.stage'), btn = root.querySelector('.pause')
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { stage.classList.add('on'); btn.hidden = true; return }
+    let on = false, paused = false
+    const tick = () => { if (paused) return; on = !on; stage.classList.toggle('on', on) }
+    tick()
+    const id = setInterval(tick, 2400)
+    btn.addEventListener('click', () => { paused = !paused; btn.textContent = paused ? 'Play' : 'Pause' })
+    return () => clearInterval(id)
+  })
+</script>
+
+<template id="application" data-name="Application · booking confirmation card" data-w="520">
+  <style>
+    :host { display: block; background: var(--taste-ground-alt); font-family: var(--taste-sans); color: var(--taste-ink); padding: 36px; }
+    .card { background: #fff; border-radius: var(--taste-radius-tile); padding: 36px 32px 28px; text-align: center; }
+    .eyebrow { font: 600 12px/16px var(--taste-sans); color: var(--taste-ink-soft); letter-spacing: .02em; }
+    h5 { margin: 8px 0 0; font: 600 32px/36px var(--taste-sans); }
+    p { margin: 8px 0 0; font: 400 17px/25px var(--taste-sans); letter-spacing: -0.022em; color: var(--taste-ink-soft); }
+    dl { margin: 24px 0 0; border-top: 1px solid var(--taste-line); text-align: left; }
+    dl div { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--taste-line); font-size: 15px; }
+    dt { color: var(--taste-ink-soft); } dd { margin: 0; }
+    .ctas { display: flex; gap: 14px; justify-content: center; margin-top: 24px; }
+    button { font: 400 17px/1 var(--taste-sans); letter-spacing: -0.022em; border: 0; border-radius: var(--taste-radius-pill); padding: 11px 21px; cursor: pointer; background: var(--taste-accent); color: #fff; transition: background-color .15s var(--taste-ease); }
+    button:hover { background: var(--taste-accent-hover); } button:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 3px; }
+    a { color: var(--taste-link); font-size: 17px; text-decoration: none; align-self: center; } a:hover { text-decoration: underline; } a:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+  <div class="card">
+    <div class="eyebrow">Repair visit</div>
+    <h5>You're all set.</h5>
+    <p>We'll see you Thursday. Bring the lamp, we'll bring the parts.</p>
+    <dl><div><dt>When</dt><dd>Thu, 10:30 AM</dd></div><div><dt>Where</dt><dd>Washington Ave studio</dd></div></dl>
+    <div class="ctas"><button type="button">Add to calendar</button><a href="#">Reschedule ›</a></div>
+  </div>
+</template>
+
+</body>
+</html>
