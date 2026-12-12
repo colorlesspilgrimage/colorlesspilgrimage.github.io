@@ -6,7 +6,7 @@
     <title>North Loop Integrations · AI for the way your business already works</title>
     <meta name="description" content="North Loop Integrations is a Minneapolis team that brings AI into the tools and workflows your business already runs. Workflow audits, custom integrations, training and ongoing support." />
     <link rel="canonical" href="https://northloopintegrations.com/" />
-    <meta name="theme-color" content="#161617" />
+    <meta name="theme-color" content="#f6f4ef" />
     <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="North Loop Integrations" />
@@ -16,7 +16,7 @@
     <meta name="twitter:card" content="summary" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/site.css" />
     <script>document.documentElement.classList.add('js')</script>
     <script type="application/ld+json">
@@ -35,10 +35,10 @@
     <a class="skip" href="#main">Skip to content</a>
 
     <header class="nav">
-      <div class="nav-inner">
+      <div class="wrap nav-inner">
         <a class="brand" href="/" aria-label="North Loop Integrations, home">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17" r="10" fill="none" stroke="#f5f5f7" stroke-width="2.4"/><path d="M16 2.5 19.5 9h-7z" fill="#2997ff"/></svg>
-          <span>North Loop Integrations</span>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="22" rx="8" fill="none" stroke="#16181b" stroke-width="3.2"/><circle cx="16" cy="6" r="4.2" fill="#bf4a22"/></svg>
+          <b>North Loop</b><span>Integrations</span>
         </a>
         <nav aria-label="Primary">
           <ul class="nav-links">
@@ -48,232 +48,198 @@
             <li><a href="#about">About</a></li>
           </ul>
         </nav>
-        <a class="nav-cta" href="#contact">Book a consult</a>
+        <a class="btn btn-fill btn-sm" href="#contact">Book a consult</a>
       </div>
     </header>
 
     <main id="main">
       <!-- Hero -->
-      <section class="tile alt hero" aria-labelledby="hero-title">
-        <p class="eyebrow rise">North Loop Integrations</p>
-        <h1 id="hero-title" class="headline rise d1">AI that works the way you already do.</h1>
-        <p class="tagline rise d2">We bring AI into the tools and workflows your business already runs. No rip and replace.</p>
-        <div class="ctas rise d3">
-          <a class="btn btn-fill" href="#contact">Book a free consult</a>
-          <a class="btn btn-ghost" href="#process">See how it works</a>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="label rise"><span class="dot" aria-hidden="true"></span>Minneapolis · AI workflow integration</p>
+            <h1 id="hero-title" class="display rise d1">AI that works the way you <span class="accent">already do.</span></h1>
+            <p class="lede rise d2">We bring AI into the tools and workflows your business already runs. No rip and replace, no new platform to learn.</p>
+            <div class="ctas rise d3">
+              <a class="btn btn-fill" href="#contact">Book a free consult <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn-line" href="#process">See how it works</a>
+            </div>
+          </div>
+
+          <svg class="line-map rise d2" viewBox="0 0 720 560" role="img" aria-label="A workflow drawn as a transit line: a request comes in, AI reads and drafts, you review, and the result is logged in your tools, then the loop starts again.">
+            <!-- branch line: where work enters -->
+            <path class="branch" d="M10 280 H110"/>
+            <text class="terminus" x="10" y="260">NEW WORK</text>
+            <!-- the loop -->
+            <path class="track" d="M110 280 V170 A110 110 0 0 1 220 60 H500 A110 110 0 0 1 610 170 V390 A110 110 0 0 1 500 500 H220 A110 110 0 0 1 110 390 Z"/>
+            <path class="run" pathLength="1000" d="M110 280 V170 A110 110 0 0 1 220 60 H500 A110 110 0 0 1 610 170 V390 A110 110 0 0 1 500 500 H220 A110 110 0 0 1 110 390 Z"/>
+            <!-- stops, exactly on the line -->
+            <circle class="stop" cx="110" cy="280" r="14"/>
+            <circle class="halo" cx="360" cy="60" r="30"/>
+            <circle class="stop stop-ai" cx="360" cy="60" r="14"/>
+            <circle class="stop" cx="610" cy="280" r="14"/>
+            <circle class="stop" cx="360" cy="500" r="14"/>
+            <!-- labels, inside the loop -->
+            <text class="name" x="142" y="275">Request comes in</text>
+            <text class="sub" x="142" y="300">email · form · call</text>
+            <text class="name" x="360" y="118" text-anchor="middle">AI reads &amp; drafts</text>
+            <text class="sub" x="360" y="144" text-anchor="middle">sorted · summarized</text>
+            <text class="name" x="578" y="275" text-anchor="end">You review</text>
+            <text class="sub" x="578" y="300" text-anchor="end">one click to approve</text>
+            <text class="name" x="360" y="442" text-anchor="middle">Logged everywhere</text>
+            <text class="sub" x="360" y="472" text-anchor="middle">CRM · books · calendar</text>
+          </svg>
         </div>
-
-        <svg class="loop" viewBox="0 0 880 420" role="img" aria-label="Your everyday tools, email, spreadsheets, calendar and chat, sit on one loop, with AI at the centre passing work between them.">
-          <defs>
-            <linearGradient id="ring" x1="0" x2="1">
-              <stop offset="0" stop-color="#c9ccd2"/><stop offset=".45" stop-color="#ffffff"/><stop offset=".7" stop-color="#d9dce1"/><stop offset="1" stop-color="#a9adb4"/>
-            </linearGradient>
-            <radialGradient id="core" cx=".38" cy=".32" r=".75">
-              <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#cfe6ff"/><stop offset=".75" stop-color="#2997ff"/><stop offset="1" stop-color="#0058b9"/>
-            </radialGradient>
-            <radialGradient id="halo" cx=".5" cy=".5" r=".5">
-              <stop offset="0" stop-color="#2997ff" stop-opacity=".35"/><stop offset="1" stop-color="#2997ff" stop-opacity="0"/>
-            </radialGradient>
-            <filter id="lift" x="-40%" y="-40%" width="180%" height="200%">
-              <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".12"/>
-            </filter>
-          </defs>
-
-          <ellipse cx="440" cy="390" rx="330" ry="16" fill="#000" opacity=".05"/>
-          <ellipse cx="440" cy="230" rx="360" ry="140" fill="none" stroke="url(#ring)" stroke-width="14"/>
-          <ellipse cx="440" cy="230" rx="360" ry="140" fill="none" stroke="#fff" stroke-width="2" opacity=".9" transform="translate(0 -4)"/>
-          <path class="run" pathLength="1000" d="M80 230 A360 140 0 1 1 800 230 A360 140 0 1 1 80 230" fill="none" stroke="#2997ff" stroke-width="4" stroke-linecap="round"/>
-
-          <!-- Core -->
-          <circle cx="440" cy="230" r="120" fill="url(#halo)"/>
-          <circle cx="440" cy="230" r="54" fill="url(#core)"/>
-          <ellipse cx="424" cy="210" rx="20" ry="11" fill="#fff" opacity=".7"/>
-          <path d="M440 152 448 168h-16z" fill="#1d1d1f"/>
-
-          <!-- Pulses where the work arrives -->
-          <circle class="pulse" cx="80" cy="230" r="54" fill="none" stroke="#2997ff" stroke-width="2" style="animation-delay:-0.84s"/>
-          <circle class="pulse" cx="440" cy="90" r="54" fill="none" stroke="#2997ff" stroke-width="2" style="animation-delay:0.91s"/>
-          <circle class="pulse" cx="800" cy="230" r="54" fill="none" stroke="#2997ff" stroke-width="2" style="animation-delay:2.66s"/>
-          <circle class="pulse" cx="440" cy="370" r="54" fill="none" stroke="#2997ff" stroke-width="2" style="animation-delay:4.41s"/>
-
-          <!-- Mail -->
-          <g filter="url(#lift)"><rect x="40" y="190" width="80" height="80" rx="20" fill="#fff"/></g>
-          <rect x="58" y="212" width="44" height="34" rx="6" fill="none" stroke="#1d1d1f" stroke-width="3"/>
-          <path d="M60 215 80 232 100 215" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/>
-          <!-- Calendar -->
-          <g filter="url(#lift)"><rect x="400" y="50" width="80" height="80" rx="20" fill="#fff"/></g>
-          <rect x="418" y="70" width="44" height="40" rx="6" fill="none" stroke="#1d1d1f" stroke-width="3"/>
-          <path d="M418 82h44M428 64v12M452 64v12" stroke="#1d1d1f" stroke-width="3" stroke-linecap="round"/>
-          <rect x="434" y="90" width="12" height="10" rx="2" fill="#0071e3"/>
-          <!-- Sheet -->
-          <g filter="url(#lift)"><rect x="760" y="190" width="80" height="80" rx="20" fill="#fff"/></g>
-          <rect x="778" y="210" width="44" height="40" rx="6" fill="none" stroke="#1d1d1f" stroke-width="3"/>
-          <path d="M778 223h44M778 237h44M793 210v40M808 210v40" stroke="#1d1d1f" stroke-width="2"/>
-          <!-- Chat -->
-          <g filter="url(#lift)"><rect x="400" y="330" width="80" height="80" rx="20" fill="#fff"/></g>
-          <path d="M420 352h40a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6h-24l-12 9v-9h-4a6 6 0 0 1-6-6v-20a6 6 0 0 1 6-6z" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M428 366h24M428 374h14" stroke="#1d1d1f" stroke-width="3" stroke-linecap="round"/>
-        </svg>
       </section>
 
-      <!-- Hours back -->
-      <section class="tile on-dark hours" aria-labelledby="hours-title">
-        <p class="eyebrow rise">What changes</p>
-        <h2 id="hours-title" class="headline rise d1">Hours back. Every week.</h2>
-        <p class="intro rise d2">Most of a workday goes to moving information from one place to another. That's exactly the work AI is good at. We find it, hand it off, and keep a person in charge of every decision that matters.</p>
-        <ul class="flows">
-          <li class="flow rise">
-            <div class="flow-steps" aria-hidden="true"><span>Inbox</span><i></i><span class="ai">AI sorts &amp; drafts</span><i></i><span>You send</span></div>
-            <h3>The inbox that triages itself.</h3>
-            <p>Requests get sorted, routed to the right person and answered in draft, so the morning starts with decisions, not digging.</p>
-          </li>
-          <li class="flow rise d1">
-            <div class="flow-steps" aria-hidden="true"><span>Notes</span><i></i><span class="ai">AI writes</span><i></i><span>You approve</span></div>
-            <h3>Quotes from a phone call.</h3>
-            <p>Your call notes become a first-draft quote or proposal in your format, with your prices, ready to check and send.</p>
-          </li>
-          <li class="flow rise d2">
-            <div class="flow-steps" aria-hidden="true"><span>Systems</span><i></i><span class="ai">AI reports</span><i></i><span>You decide</span></div>
-            <h3>Reports that write themselves.</h3>
-            <p>Numbers from the tools you already use, pulled together into a plain-English summary every Monday morning.</p>
-          </li>
-        </ul>
+      <!-- What changes -->
+      <section class="section dark" aria-labelledby="hours-title">
+        <div class="wrap">
+          <div class="head">
+            <p class="label rise">01 · What changes</p>
+            <h2 id="hours-title" class="h2 rise d1">Hours back. <span class="accent">Every week.</span></h2>
+            <p class="lede rise d2">Most of a workday goes to moving information from one place to another. That's exactly the work AI is good at. We find it, hand it off, and keep a person in charge of every decision that matters.</p>
+          </div>
+          <ul class="flows">
+            <li class="flow rise">
+              <div class="mini" aria-hidden="true"><i></i><b></b><i class="ai"></i><b></b><i></i></div>
+              <div class="mini-labels" aria-hidden="true"><span>Inbox</span><span>AI sorts &amp; drafts</span><span>You send</span></div>
+              <h3 class="h3">The inbox that triages itself.</h3>
+              <p>Requests get sorted, routed to the right person and answered in draft, so the morning starts with decisions, not digging.</p>
+            </li>
+            <li class="flow rise d1">
+              <div class="mini" aria-hidden="true"><i></i><b></b><i class="ai"></i><b></b><i></i></div>
+              <div class="mini-labels" aria-hidden="true"><span>Call notes</span><span>AI writes</span><span>You approve</span></div>
+              <h3 class="h3">Quotes from a phone call.</h3>
+              <p>Your call notes become a first-draft quote or proposal in your format, with your prices, ready to check and send.</p>
+            </li>
+            <li class="flow rise d2">
+              <div class="mini" aria-hidden="true"><i></i><b></b><i class="ai"></i><b></b><i></i></div>
+              <div class="mini-labels" aria-hidden="true"><span>Your systems</span><span>AI reports</span><span>You decide</span></div>
+              <h3 class="h3">Reports that write themselves.</h3>
+              <p>Numbers from the tools you already use, pulled together into a plain-English summary every Monday morning.</p>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <!-- Services -->
-      <div id="services" class="grid2" role="region" aria-label="Services">
-        <section class="tile alt" aria-labelledby="svc-audit">
-          <h2 id="svc-audit" class="rise">Workflow audit</h2>
-          <p class="lede rise d1">Find the hours worth saving.</p>
-          <p class="detail rise d2">We sit with your team, map how work actually moves, and hand you a short, ranked list of where AI pays off first, and where it doesn't.</p>
-          <svg class="art" viewBox="0 0 360 220" role="img" aria-label="A row of workflow bars with the two longest ones highlighted in blue">
-            <g fill="#d2d2d7">
-              <rect x="30" y="120" width="34" height="100" rx="8"/><rect x="82" y="60" width="34" height="160" rx="8" fill="#0071e3"/><rect x="134" y="150" width="34" height="70" rx="8"/>
-              <rect x="186" y="96" width="34" height="124" rx="8" fill="#0071e3" opacity=".55"/><rect x="238" y="170" width="34" height="50" rx="8"/><rect x="290" y="135" width="34" height="85" rx="8"/>
-            </g>
-          </svg>
-        </section>
-
-        <section class="tile on-dark" aria-labelledby="svc-build">
-          <h2 id="svc-build" class="rise">Custom integrations</h2>
-          <p class="lede rise d1">AI inside the tools you already pay for.</p>
-          <p class="detail rise d2">Email, CRM, accounting, scheduling, shared drives. We connect AI to the software your team opens every day, so nobody learns a new app.</p>
-          <svg class="art" viewBox="0 0 360 220" role="img" aria-label="Two app tiles joined through a glowing blue connector">
-            <defs><radialGradient id="node" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#cfe6ff"/><stop offset=".6" stop-color="#2997ff"/><stop offset="1" stop-color="#0058b9"/></radialGradient></defs>
-            <path d="M96 130H264" stroke="#2997ff" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
-            <rect x="20" y="90" width="80" height="80" rx="20" fill="#1d1d1f" stroke="#424245"/>
-            <rect x="260" y="90" width="80" height="80" rx="20" fill="#1d1d1f" stroke="#424245"/>
-            <path d="M44 118h32M44 130h32M44 142h20" stroke="#86868b" stroke-width="4" stroke-linecap="round"/>
-            <circle cx="300" cy="130" r="16" fill="none" stroke="#86868b" stroke-width="4"/>
-            <circle cx="180" cy="130" r="58" fill="#2997ff" opacity=".12"/>
-            <circle cx="180" cy="130" r="30" fill="url(#node)"/>
-          </svg>
-        </section>
-
-        <section class="tile on-dark" aria-labelledby="svc-train">
-          <h2 id="svc-train" class="rise">Team training</h2>
-          <p class="lede rise d1">Confidence, not just access.</p>
-          <p class="detail rise d2">Hands-on sessions built around your own work, so everyone knows what the tools do well, where to double-check, and what never leaves the building.</p>
-          <svg class="art" viewBox="0 0 360 220" role="img" aria-label="Three people gathered around a shared screen">
-            <rect x="90" y="40" width="180" height="110" rx="14" fill="#1d1d1f" stroke="#424245"/>
-            <path d="M112 70h90M112 88h136M112 106h70" stroke="#86868b" stroke-width="6" stroke-linecap="round"/>
-            <path d="M112 124h40" stroke="#2997ff" stroke-width="6" stroke-linecap="round"/>
-            <g fill="#424245"><circle cx="70" cy="178" r="16"/><circle cx="180" cy="186" r="16"/><circle cx="290" cy="178" r="16"/></g>
-            <g fill="#2a2a2d"><rect x="44" y="198" width="52" height="30" rx="15"/><rect x="154" y="206" width="52" height="30" rx="15"/><rect x="264" y="198" width="52" height="30" rx="15"/></g>
-          </svg>
-        </section>
-
-        <section class="tile alt" aria-labelledby="svc-care">
-          <h2 id="svc-care" class="rise">Ongoing care</h2>
-          <p class="lede rise d1">It keeps working after we leave.</p>
-          <p class="detail rise d2">Models change and businesses grow. We monitor what we build, tune it as your work changes, and are a phone call away in Minneapolis.</p>
-          <svg class="art" viewBox="0 0 360 220" role="img" aria-label="A steady line on a chart with a blue point marking today">
-            <path d="M20 60h320M20 110h320M20 160h320" stroke="#d2d2d7" stroke-width="1"/>
-            <path d="M20 170 C70 165 90 120 130 125 S200 90 240 85 300 70 340 62" fill="none" stroke="#1d1d1f" stroke-width="4" stroke-linecap="round"/>
-            <circle cx="240" cy="85" r="18" fill="#0071e3" opacity=".15"/>
-            <circle cx="240" cy="85" r="7" fill="#0071e3"/>
-          </svg>
-        </section>
-      </div>
+      <section id="services" class="section" aria-labelledby="services-title">
+        <div class="wrap">
+          <div class="head">
+            <p class="label rise">02 · Services</p>
+            <h2 id="services-title" class="h2 rise d1">Four ways we help.</h2>
+          </div>
+          <ul class="services">
+            <li class="service rise">
+              <span class="num">AUDIT</span>
+              <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="8" y="40" width="10" height="24" rx="3" fill="#e2ded5"/><rect x="24" y="18" width="10" height="46" rx="3" fill="#bf4a22"/><rect x="40" y="32" width="10" height="32" rx="3" fill="#e2ded5"/><rect x="56" y="46" width="10" height="18" rx="3" fill="#e2ded5"/></svg>
+              <h3 class="h3">Workflow audit</h3>
+              <p class="tag">Find the hours worth saving.</p>
+              <p>We sit with your team, map how work actually moves, and hand you a short, ranked list of where AI pays off first, and where it doesn't.</p>
+            </li>
+            <li class="service rise d1">
+              <span class="num">BUILD</span>
+              <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="24" width="22" height="22" rx="6" fill="none" stroke="#16181b" stroke-width="3.5"/><rect x="46" y="24" width="22" height="22" rx="6" fill="none" stroke="#16181b" stroke-width="3.5"/><path d="M26 35h20" stroke="#16181b" stroke-width="3.5"/><circle cx="36" cy="35" r="6" fill="#bf4a22"/></svg>
+              <h3 class="h3">Custom integrations</h3>
+              <p class="tag">AI inside the tools you already pay for.</p>
+              <p>Email, CRM, accounting, scheduling, shared drives. We connect AI to the software your team opens every day, so nobody learns a new app.</p>
+            </li>
+            <li class="service rise">
+              <span class="num">TRAIN</span>
+              <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="18" cy="26" r="8" fill="none" stroke="#16181b" stroke-width="3.5"/><circle cx="54" cy="26" r="8" fill="none" stroke="#16181b" stroke-width="3.5"/><circle cx="36" cy="20" r="8" fill="#bf4a22"/><path d="M6 58c0-8 5-14 12-14s12 6 12 14M42 58c0-8 5-14 12-14s12 6 12 14" fill="none" stroke="#16181b" stroke-width="3.5" stroke-linecap="round"/></svg>
+              <h3 class="h3">Team training</h3>
+              <p class="tag">Confidence, not just access.</p>
+              <p>Hands-on sessions built around your own work, so everyone knows what the tools do well, where to double-check, and what never leaves the building.</p>
+            </li>
+            <li class="service rise d1">
+              <span class="num">CARE</span>
+              <svg viewBox="0 0 72 72" aria-hidden="true"><path d="M6 50 C18 48 22 30 34 32 S50 22 66 18" fill="none" stroke="#16181b" stroke-width="3.5" stroke-linecap="round"/><circle cx="50" cy="23" r="6" fill="#bf4a22"/><path d="M6 64h60" stroke="#e2ded5" stroke-width="3"/></svg>
+              <h3 class="h3">Ongoing care</h3>
+              <p class="tag">It keeps working after we leave.</p>
+              <p>Models change and businesses grow. We monitor what we build, tune it as your work changes, and are a phone call away in Minneapolis.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
 
       <!-- Process -->
-      <section id="process" class="tile process" aria-labelledby="process-title">
-        <p class="eyebrow rise">How it works</p>
-        <h2 id="process-title" class="headline-sm rise d1">From first call to fully running.</h2>
-        <ol class="steps">
-          <li class="rise"><span class="num">01</span><h3>Listen</h3><p>A free conversation about how your business runs and where the time goes.</p><span class="when">One call</span></li>
-          <li class="rise d1"><span class="num">02</span><h3>Pilot</h3><p>We pick one workflow and build a small, working version with your real data.</p><span class="when">A few weeks</span></li>
-          <li class="rise d2"><span class="num">03</span><h3>Integrate</h3><p>What works gets rolled into your everyday tools, with your team trained on it.</p><span class="when">Fitted to you</span></li>
-          <li class="rise d3"><span class="num">04</span><h3>Support</h3><p>We watch it, measure it and keep improving it as your business changes.</p><span class="when">Ongoing</span></li>
-        </ol>
+      <section id="process" class="section" aria-labelledby="process-title">
+        <div class="wrap">
+          <div class="head">
+            <p class="label rise">03 · How it works</p>
+            <h2 id="process-title" class="h2 rise d1">From first call to fully running.</h2>
+          </div>
+          <ol class="route">
+            <li class="rise"><span class="stop" aria-hidden="true"></span><span class="when">One call</span><h3 class="h3">Listen</h3><p>A free conversation about how your business runs and where the time goes.</p></li>
+            <li class="rise d1"><span class="stop" aria-hidden="true"></span><span class="when">A few weeks</span><h3 class="h3">Pilot</h3><p>We pick one workflow and build a small, working version with your real data.</p></li>
+            <li class="rise d2"><span class="stop" aria-hidden="true"></span><span class="when">Fitted to you</span><h3 class="h3">Integrate</h3><p>What works gets rolled into your everyday tools, with your team trained on it.</p></li>
+            <li class="rise d3"><span class="stop" aria-hidden="true"></span><span class="when">Ongoing</span><h3 class="h3">Support</h3><p>We watch it, measure it and keep improving it as your business changes.</p></li>
+          </ol>
+        </div>
       </section>
 
       <!-- Principles -->
-      <section id="principles" class="tile alt principles" aria-labelledby="principles-title">
-        <p class="eyebrow rise">What we believe</p>
-        <h2 id="principles-title" class="headline-sm rise d1">Practical AI. No hype required.</h2>
-        <div class="cols">
-          <article class="col rise">
-            <svg viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="3" width="13" height="13" rx="4" fill="#1d1d1f"/><rect x="20" y="3" width="13" height="13" rx="4" fill="#1d1d1f"/><rect x="3" y="20" width="13" height="13" rx="4" fill="#1d1d1f"/><rect x="20" y="20" width="13" height="13" rx="4" fill="#0071e3"/></svg>
-            <h3>Your tools, not new ones.</h3>
-            <p>The best AI is the kind your team barely notices. We build into what you already use instead of selling you another platform.</p>
-          </article>
-          <article class="col rise d1">
-            <svg viewBox="0 0 36 36" aria-hidden="true"><rect x="6" y="15" width="24" height="18" rx="5" fill="#1d1d1f"/><path d="M11 15v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#1d1d1f" stroke-width="3"/><circle cx="18" cy="24" r="3" fill="#0071e3"/></svg>
-            <h3>Your data stays yours.</h3>
-            <p>We choose tools with clear data terms, keep sensitive information where it belongs, and explain every choice in plain English.</p>
-          </article>
-          <article class="col rise d2">
-            <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" fill="none" stroke="#1d1d1f" stroke-width="3"/><path d="M18 9v9l6 4" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <h3>Measured in hours.</h3>
-            <p>Every project starts with a number: the time it should save. If a workflow doesn't earn its keep, we'll tell you and move on.</p>
-          </article>
+      <section id="principles" class="section" aria-labelledby="principles-title">
+        <div class="wrap">
+          <div class="head">
+            <p class="label rise">04 · What we believe</p>
+            <h2 id="principles-title" class="h2 rise d1">Practical AI. No hype required.</h2>
+          </div>
+          <div class="cols">
+            <article class="col rise"><h3 class="h3">Your tools, not new ones.</h3><p>The best AI is the kind your team barely notices. We build into what you already use instead of selling you another platform.</p></article>
+            <article class="col rise d1"><h3 class="h3">Your data stays yours.</h3><p>We choose tools with clear data terms, keep sensitive information where it belongs, and explain every choice in plain English.</p></article>
+            <article class="col rise d2"><h3 class="h3">Measured in hours.</h3><p>Every project starts with a number: the time it should save. If a workflow doesn't earn its keep, we'll tell you and move on.</p></article>
+          </div>
         </div>
       </section>
 
-      <!-- Minneapolis -->
-      <section id="about" class="tile on-dark local" aria-labelledby="about-title">
-        <p class="eyebrow rise">About</p>
-        <h2 id="about-title" class="headline rise d1">Made in the North Loop.</h2>
-        <p class="intro rise d2">We're a Minneapolis team. We'll come to your office, sit with the people doing the work, and learn how things really get done before we suggest anything. Local businesses deserve a partner who picks up the phone.</p>
-        <svg class="map" viewBox="0 0 980 360" role="img" aria-label="A stylised map of a city grid beside a river, with a blue pin marking the North Loop">
-          <defs>
-            <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000"/></linearGradient>
-            <clipPath id="mapclip"><rect width="980" height="360"/></clipPath>
-          </defs>
-          <g clip-path="url(#mapclip)">
-            <g stroke="#2a2a2d" stroke-width="2" transform="rotate(-30 490 180)">
-              <path d="M-200 0H1200M-200 50H1200M-200 100H1200M-200 150H1200M-200 200H1200M-200 250H1200M-200 300H1200M-200 350H1200M-200 400H1200M-200 450H1200"/>
-              <path d="M0 -300V700M70 -300V700M140 -300V700M210 -300V700M280 -300V700M350 -300V700M420 -300V700M490 -300V700M560 -300V700M630 -300V700M700 -300V700M770 -300V700M840 -300V700M910 -300V700M980 -300V700"/>
+      <!-- About -->
+      <section id="about" class="section dark" aria-labelledby="about-title">
+        <div class="wrap about-grid">
+          <div>
+            <p class="label rise">05 · About</p>
+            <h2 id="about-title" class="h2 rise d1" style="margin-top:20px">Made in the <span class="accent">North Loop.</span></h2>
+            <p class="lede rise d2">We're a Minneapolis team. We'll come to your office, sit with the people doing the work, and learn how things really get done before we suggest anything. Local businesses deserve a partner who picks up the phone.</p>
+            <ul class="facts rise d3">
+              <li><span>Based in</span><span>North Loop, Minneapolis</span></li>
+              <li><span>Serving</span><span>Minneapolis–Saint Paul, in person and remote</span></li>
+              <li><span>First step</span><span>A free, no-pressure call</span></li>
+            </ul>
+          </div>
+          <svg class="map rise d2" viewBox="0 0 560 460" role="img" aria-label="A stylised map of a city grid beside a river, with a pin marking the North Loop">
+            <rect width="560" height="460" fill="#1e2125"/>
+            <g stroke="#2c3035" stroke-width="2" transform="rotate(-28 280 230)">
+              <path d="M-200 -40H760M-200 20H760M-200 80H760M-200 140H760M-200 200H760M-200 260H760M-200 320H760M-200 380H760M-200 440H760M-200 500H760"/>
+              <path d="M-60 -200V700M10 -200V700M80 -200V700M150 -200V700M220 -200V700M290 -200V700M360 -200V700M430 -200V700M500 -200V700M570 -200V700M640 -200V700"/>
             </g>
-            <path d="M560 -10 C600 60 640 110 700 150 S820 230 860 300 900 360 920 380" fill="none" stroke="#1c2a3a" stroke-width="46" stroke-linecap="round"/>
-            <path d="M560 -10 C600 60 640 110 700 150 S820 230 860 300 900 360 920 380" fill="none" stroke="#22364d" stroke-width="2"/>
-            <path d="M340 60 L660 250" stroke="#3a3a3d" stroke-width="5" stroke-linecap="round"/>
-            <circle class="pin-ring" cx="500" cy="150" r="14" fill="none" stroke="#2997ff" stroke-width="2"/>
-            <circle cx="500" cy="150" r="30" fill="#2997ff" opacity=".15"/>
-            <circle cx="500" cy="150" r="9" fill="#2997ff"/>
-            <text x="524" y="140" fill="#f5f5f7" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.2">North Loop</text>
-            <text x="524" y="160" fill="#86868b" font-family="Inter, -apple-system, sans-serif" font-size="13" letter-spacing="-0.1">Minneapolis, MN</text>
-            <rect y="220" width="980" height="140" fill="url(#fade)"/>
-          </g>
-        </svg>
+            <path d="M300 -10 C330 70 360 120 410 170 S500 270 520 340 540 420 560 470" fill="none" stroke="#24313d" stroke-width="44" stroke-linecap="round"/>
+            <path d="M60 120 L400 330" stroke="#3a3f45" stroke-width="5" stroke-linecap="round"/>
+            <circle class="pin-ring" cx="250" cy="190" r="14" fill="none" stroke="#ff8a5c" stroke-width="2"/>
+            <circle cx="250" cy="190" r="9" fill="#ff8a5c"/>
+            <text x="274" y="182" fill="#f2efe8" font-family="Inter Tight, Inter, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.3">North Loop</text>
+            <text x="274" y="202" fill="#9a9ea5" font-family="IBM Plex Mono, monospace" font-size="12">MINNEAPOLIS, MN</text>
+          </svg>
+        </div>
       </section>
 
       <!-- Contact -->
-      <section id="contact" class="tile contact" aria-labelledby="contact-title">
-        <h2 id="contact-title" class="headline rise">Let's find your first hour back.</h2>
-        <p class="tagline rise d1">Tell us a little about your business. We'll reply within one business day.</p>
-        <div class="ctas rise d2">
-          <a class="btn btn-fill" href="mailto:hello@northloopintegrations.com?subject=Free%20consult">Book a free consult</a>
-          <a class="more" href="mailto:hello@northloopintegrations.com">hello@northloopintegrations.com</a>
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <p class="label rise"><span class="dot" aria-hidden="true"></span>Get started</p>
+          <h2 id="contact-title" class="display rise d1" style="margin-top:28px">Let's find your first hour back.</h2>
+          <p class="lede rise d2">Tell us a little about your business. We'll reply within one business day.</p>
+          <div class="ctas rise d3">
+            <a class="btn btn-fill" href="mailto:hello@northloopintegrations.com?subject=Free%20consult">Book a free consult <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <a class="mail rise d3" href="mailto:hello@northloopintegrations.com">hello@northloopintegrations.com</a>
         </div>
-        <p class="note rise d3">Serving businesses across Minneapolis–Saint Paul, in person and remote.</p>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="footer-inner">
-        <span>Copyright © <span id="year">2026</span> North Loop Integrations. Minneapolis, Minnesota.</span>
+      <div class="wrap footer-inner">
+        <span>© <span id="year">2026</span> North Loop Integrations · Minneapolis, Minnesota</span>
         <ul>
           <li><a href="#services">Services</a></li>
           <li><a href="#process">How it works</a></li>
